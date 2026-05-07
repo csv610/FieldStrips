@@ -12,7 +12,12 @@ The algorithms implemented in this codebase are based on the following research 
 ## Credits & Contributions
 *   **Original Author & Researcher:** Keenan Crane (Carnegie Mellon University).
 *   **Original Codebase:** The original implementation can be found at [Keenan Crane's website](http://geometry.cs.cmu.edu/software).
-*   **Porting:** This repository serves as a port of the original code, adapted for modern build systems (CMake) and updated dependencies. **No credit is taken for the underlying research, mathematics, or original algorithmic implementation.**
+*   **Porting:** This repository serves as a port of the original code, specifically modernized and tested on **Mac-M1 (Apple Silicon)**. The porting process involved:
+    *   Updating the codebase to **C++20** standards.
+    *   Replacing the legacy Makefile with a modern, cross-platform **CMake** build system.
+    *   Refactoring the project structure into modular **apps** and libraries.
+    *   Adding **unit tests** to ensure algorithmic correctness during the porting process.
+    *   **No credit is taken for the underlying research, mathematics, or original algorithmic implementation.**
 
 ## Overview
 The basic function of this program is to compute a pattern of evenly-spaced stripes aligned with a given direction field. It implements variants of algorithms for generating smooth direction fields and curvature-aligned fields, as well as trivial connections for manual singularity placement.
